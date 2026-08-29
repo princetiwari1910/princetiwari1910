@@ -1,5 +1,5 @@
 # Hi, I'm Prince Tiwari  
-*"Innovating purposefully, coding ambitiously."*
+*"Innovating purposefully, coding ambitiously"*
 
 ---
 
