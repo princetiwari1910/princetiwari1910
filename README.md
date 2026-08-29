@@ -6,7 +6,7 @@
 ## About Me
 
 - 97.16 percentile in JEE Mains
-- B.Tech (CSE & AI) student at **Vedam School of Technology**
+- B.Tech (CSE and AI) student at **Vedam School of Technology**
 - Passionate about tech, creating impactful projects, & real-world problem solving
 - Open to roles in Software Engineering, Artificial Intelligence, Generative AI and Cyber Security
 - Always learning, building, and eager for collaboration & mentorship
@@ -26,7 +26,7 @@
 
 ## 🏆 Achievements
 
-- **Startup Innovation & Prototyping**  
+- **Startup Innovation and Prototyping**  
   *Developed innovative sensor and UV-C technology solutions for water purification and smart hardware monitoring*  
   - Received Delhi Govt’s **Business Blasters** seed funding
   - Designed and built smart hardware prototypes as an early startup initiative
