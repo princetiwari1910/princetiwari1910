@@ -5,6 +5,7 @@
 
 ## About Me
 
+- 97.16 percentile in JEE Mains
 - B.Tech (CSE & AI) student at **Vedam School of Technology**
 - Passionate about tech, creating impactful projects, & real-world problem solving
 - Open to roles in Software Engineering, Artificial Intelligence, Generative AI and Cyber Security
