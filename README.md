@@ -1,51 +1,45 @@
-# Hi, I'm Prince Tiwari  
-*"Innovating purposefully, coding ambitiously"*
+![Prince Tiwari — Backend and AI/ML Developer](./assets/header.svg)
 
----
+I'm a Computer Science and AI student at **Vedam School of Technology, Pune** (Class of 2029). I build Python APIs and tools that help people check the evidence behind a result, from wallet risk scores to findings in video footage.
 
-## About Me
+**2nd place out of 6,500+ teams · Hack With Hyderabad 3.0**
 
-- 97.16 percentile in JEE Mains
-- B.Tech (CSE and AI) student at **Vedam School of Technology**
-- Passionate about tech, creating impactful projects, & real-world problem solving
-- Open to roles in Software Engineering, Artificial Intelligence, Generative AI and Cyber Security
-- Always learning, building, and eager for collaboration & mentorship
+At the grand finale at Microsoft India, Hyderabad, our team presented **AfterBuy**, a commerce platform that takes orders from payment through delivery. I worked on preventing duplicate purchases during retries, verifying webhook signatures and keeping each store's data isolated.
 
----
+[LinkedIn](https://www.linkedin.com/in/princetiwari/) · [Try Tathya](https://tathya.princetiwari.tech) · [Machine learning practice](https://github.com/princetiwari1910/Machine-Learning)
 
-**Languages & DSA**  
-<p><img src="https://skillicons.dev/icons?i=js,java,py,html,css" /></p>
+## Selected projects
 
-**Backend & Frameworks**  
-<p><img src="https://skillicons.dev/icons?i=react,fastapi,supabase,postgres" /></p>
+### [**Tathya**](https://github.com/princetiwari1910/Tathya)
 
-**AI / ML & Tools**  
-<p><img src="https://skillicons.dev/icons?i=pytorch,opencv,matlab,git,github,figma" /></p>
+A wallet screening tool that traces a risk score back to individual rules and a fund-flow graph. Analysts can inspect the evidence before reviewing a draft report.
 
----
+### [**AuditLens**](https://github.com/princetiwari1910/AuditLens)
 
-## 🏆 Achievements
+A tool that checks walkthrough videos and photos against a safety checklist. Reviewers can inspect flagged areas directly in the footage.
 
-- **Startup Innovation and Prototyping**  
-  *Developed innovative sensor and UV-C technology solutions for water purification and smart hardware monitoring*  
-  - Received Delhi Govt’s **Business Blasters** seed funding
-  - Designed and built smart hardware prototypes as an early startup initiative
+### [**NetraScan**](https://github.com/princetiwari1910/NetraScan)
 
----
+A retinal image screening prototype that connects a React interface to a Python inference service using FastAPI and ONNX Runtime.
 
-### 💡 GitHub Profile Summary Cards
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=princetiwari1910&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=princetiwari1910&theme=tokyonight" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=princetiwari1910&theme=tokyonight" />
-</p>
+## Tools I work with
 
----
+| Area | Technologies |
+| --- | --- |
+| Languages | Python, Java, JavaScript, SQL |
+| Backend & data | FastAPI, Pydantic, SQLAlchemy, PostgreSQL, Supabase |
+| Machine learning & vision | PyTorch, OpenCV, ONNX Runtime |
+| Frontend | React, Vite, HTML, CSS |
 
-## 🌐 Connect With Me
+## Where I started
 
-📫 [LinkedIn](https://www.linkedin.com/in/princetiwari) 
+In high school, I built a UV-C water bottle prototype to solve a problem I had every day — finding safe drinking water on the go. That project became **Watergenics** and received seed funding through the Delhi Government's **Business Blasters** programme.
 
----
+In 2023, I received a national award from India's Ministry of Parliamentary Affairs for the Youth Parliament Competition. My JEE Main percentile was **97.16**.
 
-✨ *"Build. Code. Inspire. Make Impact."*
+<details>
+<summary>GitHub activity</summary>
+
+![GitHub contribution summary](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=princetiwari1910&theme=tokyonight)
+
+</details>
