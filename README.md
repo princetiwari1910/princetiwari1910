@@ -1,6 +1,6 @@
 ![Prince Tiwari — Backend and AI/ML Developer](./assets/header.svg)
 
-I'm a Computer Science and AI student at **Vedam School of Technology, Pune** (Class of 2029). I build Python APIs and tools that help people check the evidence behind a result, from wallet risk scores to findings in video footage.
+I build Python APIs and tools that help people check the evidence behind a result, from wallet risk scores to findings in video footage.
 
 **2nd place out of 6,500+ teams · Hack With Hyderabad 3.0**
 
