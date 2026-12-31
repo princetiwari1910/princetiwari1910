@@ -33,9 +33,7 @@ A retinal image screening prototype that connects a React interface to a Python 
 
 ## Where I started
 
-In high school, I built a UV-C water bottle prototype to solve a problem I had every day — finding safe drinking water on the go. That project became **Watergenics** and received seed funding through the Delhi Government's **Business Blasters** programme.
-
-In 2023, I received a national award from India's Ministry of Parliamentary Affairs for the Youth Parliament Competition. My JEE Main percentile was **97.16**.
+In high school, I built a UV-C water bottle prototype to solve a problem I had every day finding safe drinking water on the go. That project became **Watergenics** and received seed funding through the Delhi Government's **Business Blasters** programme.
 
 <details>
 <summary>GitHub activity</summary>
